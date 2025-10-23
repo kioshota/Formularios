@@ -50,8 +50,11 @@ fieldset {
 }
 
 
+
 div {
+    
     margin-bottom: 1rem;
+
 }
 
 input[type=file] {
